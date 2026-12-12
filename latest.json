@@ -1,10 +1,20 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "files": [
     {
-      "sha256": "4E33F982980595C462BF402C8FF19568732B3D116353A59F859D7741BD66C41D",
-      "bytes": 68897968,
-      "url": "https://github.com/werty22855/cardgame-patches/releases/download/v0.1.0/Cardgame.pck"
+      "bytes": 68898672,
+      "path": "game/Cardgame.pck",
+      "sha256": "180968D84EED3FD7122B09BC9813B9ADE8C634DA75D97F588EF74718967E4DCA"
+    },
+    {
+      "bytes": 85908120,
+      "path": "game/Engine.zip",
+      "sha256": "0C32E549D926FA125B502DF6EF2D7B3C9A6FDC93DF676B1CD429F8B36804BF8B"
+    },
+    {
+      "bytes": 298,
+      "path": "Play.cmd",
+      "sha256": "B85C7C2B29DC79C651CE8627B19C974AF970EC3E150B79933E7993CFDE7FFE23"
     }
   ]
 }
