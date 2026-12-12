@@ -2,11 +2,6 @@
   "version": "0.1.0",
   "files": [
     {
-      "sha256": "86DF58B0BB6F6E7BCC477805DDB79662B6EBFC82EB3C0F3A943BC56B75B251B7",
-      "bytes": 154692693,
-      "url": "https://github.com/werty22855/cardgame-patches/releases/download/v0.1.0/Cardgame-Current.zip"
-    },
-    {
       "sha256": "4E33F982980595C462BF402C8FF19568732B3D116353A59F859D7741BD66C41D",
       "bytes": 68897968,
       "url": "https://github.com/werty22855/cardgame-patches/releases/download/v0.1.0/Cardgame.pck"
