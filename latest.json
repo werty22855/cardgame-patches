@@ -1,10 +1,10 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "files": [
     {
-      "bytes": 75501260,
+      "bytes": 75503420,
       "path": "game/Cardgame.pck",
-      "sha256": "C820F3DE47272283431208C37E49FEA58F8AEC64D6CB8F557B1924E3CBC6FD9E"
+      "sha256": "AE7A14535505BB014BA6242194F5C9A5FB547D6571337A63BA55D49F480E548E"
     },
     {
       "bytes": 85908120,
